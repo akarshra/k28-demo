@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K28 Global Travels | Premium Visa, Holiday & Study Abroad Services</title>
+  <meta name="description" content="Explore the world without limits with K28 Global Travels. Premium visa consultancy, luxury holiday packages, flight bookings, cruise lines, and global study abroad guidance.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body class="bg-white text-gray-800 font-sans antialiased overflow-x-hidden">
+
+  <!-- ==========================================
+       GLOBAL LOADER / SKELETON PRELOADER
+       ========================================== -->
+  <div id="global-preloader" class="fixed inset-0 z-9999 flex flex-col items-center justify-center bg-primary transition-opacity duration-700">
+    <div class="relative flex flex-col items-center">
+      <!-- Premium Gyroscopic Gold Spinner -->
+      <div class="relative w-24 h-24 mb-8">
+        <!-- Outer Gold Ring -->
+        <div class="absolute inset-0 border-4 border-transparent border-t-secondary border-b-secondary rounded-full animate-spin-slow"></div>
+        <!-- Inner Gold Ring (reversing) -->
+        <div class="absolute inset-2 border-4 border-transparent border-l-secondary border-r-secondary rounded-full animate-spin-reverse-fast"></div>
+        <!-- Center Glowing Phoenix Emblem Core -->
+        <div class="absolute inset-6 bg-gradient-to-tr from-secondary to-accent rounded-full animate-pulse shadow-[0_0_20px_rgba(197,168,128,0.6)]"></div>
+      </div>
+      
+      <!-- Premium Branding text -->
+      <div class="text-center">
+        <h1 class="font-display font-bold text-white text-base tracking-[0.25em] uppercase mb-2">K28 Global Travels</h1>
+        <p class="text-secondary/70 font-sans text-[10px] tracking-[0.4em] uppercase animate-pulse">Designing your journey...</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       SCROLL PROGRESS BAR
+       ========================================== -->
+  <div id="scroll-progress-bar" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-secondary via-primary to-accent z-50 transition-all duration-75" style="width: 0%;"></div>
+
+  <!-- ==========================================
+       SECTION 1 — FLOATING NAVIGATION
+       ========================================== -->
+  <header id="main-header" class="fixed top-0 inset-x-0 z-40 transition-all duration-300 py-6 px-4 md:px-8 border-b border-transparent">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#" class="flex items-center gap-3 group" aria-label="K28 Global Travels Homepage">
+        <img src="/images/logo.jpg" alt="K28 Global Travels Logo" class="w-11 h-11 rounded-full border border-secondary shadow-md animate-gold-glow transition-transform duration-300 group-hover:scale-105">
+        <span class="font-display font-extrabold text-base sm:text-lg text-white tracking-tight transition-colors duration-300 group-hover:text-secondary dark-scroll-text">K28 Global Travels</span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <nav class="hidden lg:flex items-center gap-8">
+        <ul class="flex items-center gap-8 font-medium text-sm text-gray-600 dark-scroll-nav-text">
+          <li><a href="#" class="hover:text-primary transition-colors duration-300">Home</a></li>
+          <li><a href="#services" class="hover:text-primary transition-colors duration-300">Services</a></li>
+          <li><a href="#destinations" class="hover:text-primary transition-colors duration-300">Destinations</a></li>
+          <li><a href="#packages" class="hover:text-primary transition-colors duration-300">Packages</a></li>
+          <li><a href="#study-abroad" class="hover:text-primary transition-colors duration-300">Study Abroad</a></li>
+          <li><a href="#contact" class="hover:text-primary transition-colors duration-300">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Right CTA -->
+      <div class="hidden lg:flex items-center gap-4">
+        <button data-dialog-target="consultation-modal" class="relative overflow-hidden bg-primary hover:bg-primary/95 text-white font-semibold text-sm px-6 py-3 rounded-full transition-all duration-300 shadow-md hover:shadow-lg active:scale-95 group ripple-btn">
+          <span class="relative z-10 flex items-center gap-2">
+            Book Consultation
+            <i data-lucide="arrow-right" class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1"></i>
+          </span>
+        </button>
+      </div>
+
+      <!-- Hamburger Button (Mobile) -->
+      <button id="mobile-menu-btn" class="lg:hidden p-2 text-white hover:text-secondary focus:outline-none dark-scroll-menu-text" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="mobile-nav-menu">
+        <i data-lucide="menu" id="menu-icon" class="w-6 h-6 transition-transform duration-300"></i>
+        <i data-lucide="x" id="close-icon" class="w-6 h-6 hidden transition-transform duration-300"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu Overlay -->
+  <div id="mobile-nav-menu" class="fixed inset-y-0 right-0 z-30 w-full max-w-sm bg-white shadow-2xl p-6 flex flex-col justify-between transform translate-x-full transition-transform duration-500 ease-out lg:hidden" aria-hidden="true">
+    <div class="mt-16">
+      <ul class="flex flex-col gap-6 font-display font-semibold text-xl text-gray-800">
+        <li><a href="#" class="mobile-nav-link block hover:text-primary transition-colors py-2 border-b border-gray-100">Home</a></li>
+        <li><a href="#services" class="mobile-nav-link block hover:text-primary transition-colors py-2 border-b border-gray-100">Services</a></li>
+        <li><a href="#destinations" class="mobile-nav-link block hover:text-primary transition-colors py-2 border-b border-gray-100">Destinations</a></li>
+        <li><a href="#packages" class="mobile-nav-link block hover:text-primary transition-colors py-2 border-b border-gray-100">Packages</a></li>
+        <li><a href="#study-abroad" class="mobile-nav-link block hover:text-primary transition-colors py-2 border-b border-gray-100">Study Abroad</a></li>
+        <li><a href="#contact" class="mobile-nav-link block hover:text-primary transition-colors py-2 border-b border-gray-100">Contact</a></li>
+      </ul>
+    </div>
+    <div class="mb-8">
+      <button data-dialog-target="consultation-modal" class="w-full bg-primary hover:bg-primary/95 text-white font-semibold py-4 rounded-full transition-all text-center flex items-center justify-center gap-2 shadow-lg ripple-btn">
+        Book Consultation
+        <i data-lucide="arrow-right" class="w-5 h-5"></i>
+      </button>
+    </div>
+  </div>
+  <div id="mobile-nav-backdrop" class="fixed inset-0 z-20 bg-black/40 backdrop-blur-sm hidden transition-opacity duration-300 opacity-0 lg:hidden"></div>
+
+  <!-- ==========================================
+       SECTION 2 — HERO
+       ========================================== -->
+  <section class="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden bg-gray-50">
+    <!-- Immersive Background Image with Gradients -->
+    <div class="absolute inset-0 z-0">
+      <img src="/images/hero_bg.png" alt="Majestic travel mountain landscape background" class="w-full h-full object-cover filter brightness-[0.85]" fetchpriority="high">
+      <!-- Gradient Overlays for Airbnb/Apple feel -->
+      <div class="absolute inset-0 bg-gradient-to-r from-black/60 via-black/40 to-transparent"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-white via-transparent to-black/30"></div>
+    </div>
+
+    <!-- Floating Travel Elements -->
+    <div class="absolute inset-0 z-10 pointer-events-none hidden md:block overflow-hidden">
+      <!-- Plane -->
+      <div class="absolute top-[15%] right-[10%] bg-white/10 backdrop-blur-md border border-white/20 p-4 rounded-2xl shadow-xl animate-float-slow transition-transform hover:scale-110">
+        <i data-lucide="plane" class="w-8 h-8 text-accent"></i>
+      </div>
+      <!-- Passport -->
+      <div class="absolute bottom-[20%] left-[5%] bg-white/10 backdrop-blur-md border border-white/20 p-4 rounded-2xl shadow-xl animate-float-medium transition-transform hover:scale-110">
+        <i data-lucide="book-open" class="w-8 h-8 text-secondary"></i>
+      </div>
+      <!-- Location Pin -->
+      <div class="absolute top-[35%] left-[45%] bg-white/10 backdrop-blur-md border border-white/20 p-3 rounded-full shadow-xl animate-float-fast transition-transform hover:scale-110">
+        <i data-lucide="map-pin" class="w-6 h-6 text-accent"></i>
+      </div>
+      <!-- Suitcase -->
+      <div class="absolute bottom-[15%] right-[25%] bg-white/10 backdrop-blur-md border border-white/20 p-4 rounded-2xl shadow-xl animate-float-slow transition-transform hover:scale-110">
+        <i data-lucide="briefcase" class="w-8 h-8 text-white"></i>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 md:px-8 w-full relative z-10">
+      <div class="max-w-3xl text-white">
+        <!-- Subtitle badge -->
+        <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-sm font-semibold tracking-wide text-accent mb-6 animate-fade-in-up">
+          <i data-lucide="sparkles" class="w-4 h-4"></i>
+          Redefining Luxury Travel
+        </span>
+
+        <!-- Headline -->
+        <h1 class="font-display font-extrabold text-4xl sm:text-5xl md:text-7xl tracking-tight leading-[1.1] mb-6 text-white animate-fade-in-up delay-100">
+          Explore The World <br>
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-secondary via-accent to-white">Without Limits</span>
+        </h1>
+
+        <!-- Subheadline -->
+        <p class="text-lg md:text-xl text-gray-200 font-light leading-relaxed mb-8 max-w-2xl animate-fade-in-up delay-200">
+          Visa Consultancy, Holiday Packages, Flight Tickets, Cruise Bookings & Study Abroad Services — Everything in one place.
+        </p>
+
+        <!-- Buttons -->
+        <div class="flex flex-col sm:flex-row gap-4 mb-12 animate-fade-in-up delay-300">
+          <button data-dialog-target="consultation-modal" class="bg-accent hover:bg-accent/90 text-white font-bold px-8 py-4 rounded-full text-center shadow-lg hover:shadow-accent/20 transition-all active:scale-95 flex items-center justify-center gap-2 ripple-btn">
+            Get Free Consultation
+            <i data-lucide="arrow-right" class="w-5 h-5"></i>
+          </button>
+          <a href="#destinations" class="bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white font-semibold px-8 py-4 rounded-full text-center shadow-md transition-all active:scale-95 flex items-center justify-center gap-2">
+            Explore Packages
+          </a>
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="inline-flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-8 md:gap-12 bg-black/50 backdrop-blur-lg border border-white/15 rounded-2xl p-4 sm:px-6 sm:py-3.5 animate-fade-in-up delay-400 w-full sm:w-auto">
+          <div class="flex items-center gap-2.5">
+            <span class="flex items-center justify-center w-5.5 h-5.5 rounded-full bg-accent/20 border border-accent/40 text-accent">
+              <i data-lucide="check" class="w-3.5 h-3.5"></i>
+            </span>
+            <span class="text-xs sm:text-sm font-semibold tracking-wide text-gray-100">Visa Experts</span>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <span class="flex items-center justify-center w-5.5 h-5.5 rounded-full bg-accent/20 border border-accent/40 text-accent">
+              <i data-lucide="check" class="w-3.5 h-3.5"></i>
+            </span>
+            <span class="text-xs sm:text-sm font-semibold tracking-wide text-gray-100">Fast Processing</span>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <span class="flex items-center justify-center w-5.5 h-5.5 rounded-full bg-accent/20 border border-accent/40 text-accent">
+              <i data-lucide="check" class="w-3.5 h-3.5"></i>
+            </span>
+            <span class="text-xs sm:text-sm font-semibold tracking-wide text-gray-100">Affordable Packages</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+  </section>
+
+  <!-- ==========================================
+       SECTION 3 — SERVICES
+       ========================================== -->
+  <section id="services" class="py-24 bg-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 relative z-10">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16 scroll-reveal fade-up">
+        <span class="text-primary font-bold text-xs uppercase tracking-widest bg-primary/5 px-4 py-1.5 rounded-full inline-block mb-3">Our Offerings</span>
+        <h2 class="font-display font-extrabold text-3xl md:text-5xl text-gray-900 leading-tight mb-4">
+          World-Class Travel Solutions
+        </h2>
+        <p class="text-gray-500 font-light text-base md:text-lg">
+          From custom visas to elite destinations, we handle every detail of your journey with meticulous precision.
+        </p>
+      </div>
+
+      <!-- Services Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Service 1: Visa Consultancy -->
+        <div class="service-card group bg-gray-50 hover:bg-white border border-gray-100 hover:border-primary/20 p-8 rounded-3xl transition-all duration-500 shadow-sm hover:shadow-xl hover:-translate-y-2 flex flex-col justify-between min-h-[300px] scroll-reveal fade-up">
+          <div>
+            <div class="w-14 h-14 bg-primary/5 group-hover:bg-primary text-primary group-hover:text-white rounded-2xl flex items-center justify-center transition-all duration-500 mb-6 shadow-inner">
+              <i data-lucide="file-check" class="w-7 h-7"></i>
+            </div>
+            <h3 class="font-display font-bold text-xl text-gray-900 mb-3 group-hover:text-primary transition-colors">Visa Consultancy</h3>
+            <p class="text-gray-500 font-light text-sm leading-relaxed">
+              Highly successful document verification, form assistance, and mock interview preparations for absolute peace of mind.
+            </p>
+          </div>
+          <div class="mt-6 flex items-center justify-between text-primary font-bold text-sm">
+            <span>Learn More</span>
+            <i data-lucide="chevron-right" class="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1.5"></i>
+          </div>
+        </div>
+
+        <!-- Service 2: Holiday Packages -->
+        <div class="service-card group bg-gray-50 hover:bg-white border border-gray-100 hover:border-primary/20 p-8 rounded-3xl transition-all duration-500 shadow-sm hover:shadow-xl hover:-translate-y-2 flex flex-col justify-between min-h-[300px] scroll-reveal fade-up delay-100">
+          <div>
+            <div class="w-14 h-14 bg-primary/5 group-hover:bg-primary text-primary group-hover:text-white rounded-2xl flex items-center justify-center transition-all duration-500 mb-6 shadow-inner">
+              <i data-lucide="palmtree" class="w-7 h-7"></i>
+            </div>
+            <h3 class="font-display font-bold text-xl text-gray-900 mb-3 group-hover:text-primary transition-colors">Holiday Packages</h3>
+            <p class="text-gray-500 font-light text-sm leading-relaxed">
+              Curated luxury and premium customized vacation packages across Asia, Europe, Middle East, and beyond.
+            </p>
+          </div>
+          <div class="mt-6 flex items-center justify-between text-primary font-bold text-sm">
+            <span>Learn More</span>
+            <i data-lucide="chevron-right" class="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1.5"></i>
+          </div>
+        </div>
+
+        <!-- Service 3: Flight Tickets -->
+        <div class="service-card group bg-gray-50 hover:bg-white border border-gray-100 hover:border-primary/20 p-8 rounded-3xl transition-all duration-500 shadow-sm hover:shadow-xl hover:-translate-y-2 flex flex-col justify-between min-h-[300px] scroll-reveal fade-up delay-200">
+          <div>
+            <div class="w-14 h-14 bg-primary/5 group-hover:bg-primary text-primary group-hover:text-white rounded-2xl flex items-center justify-center transition-all duration-500 mb-6 shadow-inner">
+              <i data-lucide="plane-takeoff" class="w-7 h-7"></i>
+            </div>
+            <h3 class="font-display font-bold text-xl text-gray-900 mb-3 group-hover:text-primary transition-colors">Flight Tickets</h3>
+            <p class="text-gray-500 font-light text-sm leading-relaxed">
+              Best-in-class airfares, flexible flight scheduling, premium business, and first-class travel options.
+            </p>
+          </div>
+          <div class="mt-6 flex items-center justify-between text-primary font-bold text-sm">
+            <span>Learn More</span>
+            <i data-lucide="chevron-right" class="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1.5"></i>
+          </div>
+        </div>
+
+        <!-- Service 4: Cruise Booking -->
+        <div class="service-card group bg-gray-50 hover:bg-white border border-gray-100 hover:border-primary/20 p-8 rounded-3xl transition-all duration-500 shadow-sm hover:shadow-xl hover:-translate-y-2 flex flex-col justify-between min-h-[300px] scroll-reveal fade-up">
+          <div>
+            <div class="w-14 h-14 bg-primary/5 group-hover:bg-primary text-primary group-hover:text-white rounded-2xl flex items-center justify-center transition-all duration-500 mb-6 shadow-inner">
+              <i data-lucide="ship" class="w-7 h-7"></i>
+            </div>
+            <h3 class="font-display font-bold text-xl text-gray-900 mb-3 group-hover:text-primary transition-colors">Cruise Booking</h3>
+            <p class="text-gray-500 font-light text-sm leading-relaxed">
+              Charter luxurious ocean cruises and boutique river voyages from Royal Caribbean, Celebrity, and more.
+            </p>
+          </div>
+          <div class="mt-6 flex items-center justify-between text-primary font-bold text-sm">
+            <span>Learn More</span>
+            <i data-lucide="chevron-right" class="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1.5"></i>
+          </div>
+        </div>
+
+        <!-- Service 5: Study Abroad -->
+        <div class="service-card group bg-gray-50 hover:bg-white border border-gray-100 hover:border-primary/20 p-8 rounded-3xl transition-all duration-500 shadow-sm hover:shadow-xl hover:-translate-y-2 flex flex-col justify-between min-h-[300px] scroll-reveal fade-up delay-100">
+          <div>
+            <div class="w-14 h-14 bg-primary/5 group-hover:bg-primary text-primary group-hover:text-white rounded-2xl flex items-center justify-center transition-all duration-500 mb-6 shadow-inner">
+              <i data-lucide="graduation-cap" class="w-7 h-7"></i>
+            </div>
+            <h3 class="font-display font-bold text-xl text-gray-900 mb-3 group-hover:text-primary transition-colors">Study Abroad</h3>
+            <p class="text-gray-500 font-light text-sm leading-relaxed">
+              Complete educational admissions support, visa routing, scholarship application, and overseas onboarding.
+            </p>
+          </div>
+          <div class="mt-6 flex items-center justify-between text-primary font-bold text-sm">
+            <span>Learn More</span>
+            <i data-lucide="chevron-right" class="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1.5"></i>
+          </div>
+        </div>
+
+        <!-- Service 6: Travel Insurance -->
+        <div class="service-card group bg-gray-50 hover:bg-white border border-gray-100 hover:border-primary/20 p-8 rounded-3xl transition-all duration-500 shadow-sm hover:shadow-xl hover:-translate-y-2 flex flex-col justify-between min-h-[300px] scroll-reveal fade-up delay-200">
+          <div>
+            <div class="w-14 h-14 bg-primary/5 group-hover:bg-primary text-primary group-hover:text-white rounded-2xl flex items-center justify-center transition-all duration-500 mb-6 shadow-inner">
+              <i data-lucide="shield-check" class="w-7 h-7"></i>
+            </div>
+            <h3 class="font-display font-bold text-xl text-gray-900 mb-3 group-hover:text-primary transition-colors">Travel Insurance</h3>
+            <p class="text-gray-500 font-light text-sm leading-relaxed">
+              Comprehensive global insurance coverage protecting your health, flights, luggage, and journey cancellations.
+            </p>
+          </div>
+          <div class="mt-6 flex items-center justify-between text-primary font-bold text-sm">
+            <span>Learn More</span>
+            <i data-lucide="chevron-right" class="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1.5"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 4 — WHY CHOOSE US
+       ========================================== -->
+  <section class="py-24 bg-gray-50 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <!-- Left: Illustration of travelers -->
+        <div class="relative scroll-reveal slide-left">
+          <div class="absolute -inset-4 bg-gradient-to-tr from-secondary to-primary opacity-10 blur-2xl rounded-full"></div>
+          <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-white">
+            <img src="/images/why_us.png" alt="Diverse happy travelers showing group travel planning" class="w-full h-auto object-cover max-h-[500px]">
+          </div>
+          <!-- Trust metrics floating card -->
+          <div class="absolute bottom-6 right-6 bg-white/95 backdrop-blur-md border border-gray-100 p-6 rounded-2xl shadow-xl flex items-center gap-4 max-w-xs animate-float-slow">
+            <div class="w-12 h-12 bg-accent/20 text-accent rounded-full flex items-center justify-center">
+              <i data-lucide="award" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-gray-400">Award Winning</p>
+              <h4 class="font-display font-bold text-sm text-gray-800">Best Travel Agency 2026</h4>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Benefits -->
+        <div class="scroll-reveal slide-right">
+          <span class="text-primary font-bold text-xs uppercase tracking-widest bg-primary/5 px-4 py-1.5 rounded-full inline-block mb-3">Why Choose Us</span>
+          <h2 class="font-display font-extrabold text-3xl md:text-5xl text-gray-900 leading-tight mb-6">
+            Crafting Extraordinary Global Experiences
+          </h2>
+          <p class="text-gray-500 font-light text-base leading-relaxed mb-10">
+            We simplify complex processes and craft flawless travel itineraries. Our experience ensures that you can focus on building lifelong memories.
+          </p>
+
+          <!-- Features Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+            <!-- Benefit 1 -->
+            <div class="flex items-start gap-4">
+              <div class="flex-shrink-0 w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center">
+                <i data-lucide="compass" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-display font-semibold text-gray-900 mb-1">Expert Visa Guidance</h4>
+                <p class="text-gray-500 text-xs font-light">Direct advice from retired visa processing officers.</p>
+              </div>
+            </div>
+
+            <!-- Benefit 2 -->
+            <div class="flex items-start gap-4">
+              <div class="flex-shrink-0 w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center">
+                <i data-lucide="banknote" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-display font-semibold text-gray-900 mb-1">Affordable Pricing</h4>
+                <p class="text-gray-500 text-xs font-light">Guaranteed value for luxury itineraries and airline tickets.</p>
+              </div>
+            </div>
+
+            <!-- Benefit 3 -->
+            <div class="flex items-start gap-4">
+              <div class="flex-shrink-0 w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center">
+                <i data-lucide="phone-call" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-display font-semibold text-gray-900 mb-1">24/7 Customer Support</h4>
+                <p class="text-gray-500 text-xs font-light">Global helpline supporting travelers in all timezones.</p>
+              </div>
+            </div>
+
+            <!-- Benefit 4 -->
+            <div class="flex items-start gap-4">
+              <div class="flex-shrink-0 w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center">
+                <i data-lucide="users" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-display font-semibold text-gray-900 mb-1">Trusted Travel Experts</h4>
+                <p class="text-gray-500 text-xs font-light">Over 10 years of successful corporate travel operations.</p>
+              </div>
+            </div>
+
+            <!-- Benefit 5 -->
+            <div class="flex items-start gap-4">
+              <div class="flex-shrink-0 w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center">
+                <i data-lucide="file-text" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-display font-semibold text-gray-900 mb-1">Fast Documentation</h4>
+                <p class="text-gray-500 text-xs font-light">Accelerated pipelines for tourist and student visas.</p>
+              </div>
+            </div>
+
+            <!-- Benefit 6 -->
+            <div class="flex items-start gap-4">
+              <div class="flex-shrink-0 w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center">
+                <i data-lucide="globe" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-display font-semibold text-gray-900 mb-1">Worldwide Destinations</h4>
+                <p class="text-gray-500 text-xs font-light">Strategic networks across 50+ countries worldwide.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 5 — POPULAR DESTINATIONS
+       ========================================== -->
+  <section id="destinations" class="py-24 bg-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 relative z-10">
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 scroll-reveal fade-up">
+        <div class="max-w-xl">
+          <span class="text-primary font-bold text-xs uppercase tracking-widest bg-primary/5 px-4 py-1.5 rounded-full inline-block mb-3">Trending Getaways</span>
+          <h2 class="font-display font-extrabold text-3xl md:text-5xl text-gray-900 leading-tight">
+            Popular Destinations
+          </h2>
+        </div>
+        <!-- Scroll navigation buttons for desktop -->
+        <div class="hidden md:flex gap-4 mt-6 md:mt-0">
+          <button id="dest-prev" class="w-12 h-12 rounded-full border border-gray-200 hover:border-primary hover:bg-primary/5 text-gray-700 hover:text-primary flex items-center justify-center transition-all duration-300 active:scale-95" aria-label="Previous Destinations Slide">
+            <i data-lucide="chevron-left" class="w-6 h-6"></i>
+          </button>
+          <button id="dest-next" class="w-12 h-12 rounded-full border border-gray-200 hover:border-primary hover:bg-primary/5 text-gray-700 hover:text-primary flex items-center justify-center transition-all duration-300 active:scale-95" aria-label="Next Destinations Slide">
+            <i data-lucide="chevron-right" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Horizontal Swipe Slider -->
+      <div id="dest-slider" class="flex gap-8 overflow-x-auto snap-x snap-mandatory scrollbar-none pb-6 scroll-smooth">
+        <!-- Destination Card 1: Dubai -->
+        <div class="snap-start flex-shrink-0 w-80 sm:w-96 bg-gray-50 border border-gray-100 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 group">
+          <div class="h-64 overflow-hidden relative">
+            <img src="/images/dest_dubai.png" alt="Dubai skyline view with luxury marina" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+            <span class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-4 py-1 rounded-full text-xs font-bold text-primary shadow-md">Visa Available</span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="font-display font-bold text-xl text-gray-800">Dubai</h3>
+              <div class="flex items-center gap-1 text-accent">
+                <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                <span class="text-sm font-semibold text-gray-800">4.9</span>
+              </div>
+            </div>
+            <p class="text-xs text-gray-400 mb-6 flex items-center gap-1">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> United Arab Emirates
+            </p>
+            <div class="flex items-center justify-between border-t border-gray-100 pt-4">
+              <div>
+                <p class="text-xs text-gray-400">Starting from</p>
+                <p class="font-display font-extrabold text-lg text-primary">₹45,000</p>
+              </div>
+              <button data-dialog-target="consultation-modal" class="bg-primary hover:bg-secondary text-white font-semibold text-xs px-5 py-3 rounded-full transition-all duration-300">
+                Book Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Destination Card 2: Singapore -->
+        <div class="snap-start flex-shrink-0 w-80 sm:w-96 bg-gray-50 border border-gray-100 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 group">
+          <div class="h-64 overflow-hidden relative">
+            <img src="/images/dest_singapore.png" alt="Futuristic Gardens by the Bay in Singapore" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+            <span class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-4 py-1 rounded-full text-xs font-bold text-primary shadow-md">Best Seller</span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="font-display font-bold text-xl text-gray-800">Singapore</h3>
+              <div class="flex items-center gap-1 text-accent">
+                <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                <span class="text-sm font-semibold text-gray-800">4.8</span>
+              </div>
+            </div>
+            <p class="text-xs text-gray-400 mb-6 flex items-center gap-1">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Southeast Asia
+            </p>
+            <div class="flex items-center justify-between border-t border-gray-100 pt-4">
+              <div>
+                <p class="text-xs text-gray-400">Starting from</p>
+                <p class="font-display font-extrabold text-lg text-primary">₹52,000</p>
+              </div>
+              <button data-dialog-target="consultation-modal" class="bg-primary hover:bg-secondary text-white font-semibold text-xs px-5 py-3 rounded-full transition-all duration-300">
+                Book Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Destination Card 3: Thailand -->
+        <div class="snap-start flex-shrink-0 w-80 sm:w-96 bg-gray-50 border border-gray-100 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 group">
+          <div class="h-64 overflow-hidden relative">
+            <img src="/images/dest_thailand.png" alt="Tropical Thai beach and longtail boats" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+            <span class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-4 py-1 rounded-full text-xs font-bold text-primary shadow-md">Visa Free</span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="font-display font-bold text-xl text-gray-800">Thailand</h3>
+              <div class="flex items-center gap-1 text-accent">
+                <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                <span class="text-sm font-semibold text-gray-800">4.7</span>
+              </div>
+            </div>
+            <p class="text-xs text-gray-400 mb-6 flex items-center gap-1">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Bangkok & Phuket
+            </p>
+            <div class="flex items-center justify-between border-t border-gray-100 pt-4">
+              <div>
+                <p class="text-xs text-gray-400">Starting from</p>
+                <p class="font-display font-extrabold text-lg text-primary">₹32,000</p>
+              </div>
+              <button data-dialog-target="consultation-modal" class="bg-primary hover:bg-secondary text-white font-semibold text-xs px-5 py-3 rounded-full transition-all duration-300">
+                Book Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Destination Card 4: Malaysia -->
+        <div class="snap-start flex-shrink-0 w-80 sm:w-96 bg-gray-50 border border-gray-100 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 group">
+          <div class="h-64 overflow-hidden relative">
+            <img src="/images/dest_malaysia.png" alt="Petronas Towers night view in Kuala Lumpur" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+            <span class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-4 py-1 rounded-full text-xs font-bold text-primary shadow-md">E-Visa Fast</span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="font-display font-bold text-xl text-gray-800">Malaysia</h3>
+              <div class="flex items-center gap-1 text-accent">
+                <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                <span class="text-sm font-semibold text-gray-800">4.6</span>
+              </div>
+            </div>
+            <p class="text-xs text-gray-400 mb-6 flex items-center gap-1">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Kuala Lumpur
+            </p>
+            <div class="flex items-center justify-between border-t border-gray-100 pt-4">
+              <div>
+                <p class="text-xs text-gray-400">Starting from</p>
+                <p class="font-display font-extrabold text-lg text-primary">₹38,000</p>
+              </div>
+              <button data-dialog-target="consultation-modal" class="bg-primary hover:bg-secondary text-white font-semibold text-xs px-5 py-3 rounded-full transition-all duration-300">
+                Book Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Destination Card 5: Bali -->
+        <div class="snap-start flex-shrink-0 w-80 sm:w-96 bg-gray-50 border border-gray-100 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 group">
+          <div class="h-64 overflow-hidden relative">
+            <img src="/images/dest_bali.png" alt="Lake Ulun Danu Bratan Temple in Bali" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+            <span class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-4 py-1 rounded-full text-xs font-bold text-primary shadow-md">Top Rated</span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="font-display font-bold text-xl text-gray-800">Bali</h3>
+              <div class="flex items-center gap-1 text-accent">
+                <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                <span class="text-sm font-semibold text-gray-800">4.9</span>
+              </div>
+            </div>
+            <p class="text-xs text-gray-400 mb-6 flex items-center gap-1">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Indonesia
+            </p>
+            <div class="flex items-center justify-between border-t border-gray-100 pt-4">
+              <div>
+                <p class="text-xs text-gray-400">Starting from</p>
+                <p class="font-display font-extrabold text-lg text-primary">₹42,000</p>
+              </div>
+              <button data-dialog-target="consultation-modal" class="bg-primary hover:bg-secondary text-white font-semibold text-xs px-5 py-3 rounded-full transition-all duration-300">
+                Book Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Destination Card 6: Europe -->
+        <div class="snap-start flex-shrink-0 w-80 sm:w-96 bg-gray-50 border border-gray-100 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 group">
+          <div class="h-64 overflow-hidden relative">
+            <img src="/images/dest_europe.png" alt="Positano coast in Italy Europe" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+            <span class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-4 py-1 rounded-full text-xs font-bold text-primary shadow-md">Schengen Visa</span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="font-display font-bold text-xl text-gray-800">Europe Scenic</h3>
+              <div class="flex items-center gap-1 text-accent">
+                <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                <span class="text-sm font-semibold text-gray-800">4.9</span>
+              </div>
+            </div>
+            <p class="text-xs text-gray-400 mb-6 flex items-center gap-1">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Paris, Italy & Swiss
+            </p>
+            <div class="flex items-center justify-between border-t border-gray-100 pt-4">
+              <div>
+                <p class="text-xs text-gray-400">Starting from</p>
+                <p class="font-display font-extrabold text-lg text-primary">₹1,15,000</p>
+              </div>
+              <button data-dialog-target="consultation-modal" class="bg-primary hover:bg-secondary text-white font-semibold text-xs px-5 py-3 rounded-full transition-all duration-300">
+                Book Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 6 — VISA PROCESS TIMELINE
+       ========================================== -->
+  <section class="py-24 bg-gray-50 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 relative z-10">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-20 scroll-reveal fade-up">
+        <span class="text-primary font-bold text-xs uppercase tracking-widest bg-primary/5 px-4 py-1.5 rounded-full inline-block mb-3">Our Methodology</span>
+        <h2 class="font-display font-extrabold text-3xl md:text-5xl text-gray-900 leading-tight mb-4">
+          Seamless 5-Step Visa Journey
+        </h2>
+        <p class="text-gray-500 font-light text-base">
+          Our refined submission lifecycle converts complex documentation into effortless approvals.
+        </p>
+      </div>
+
+      <!-- Timeline Container -->
+      <div class="relative max-w-5xl mx-auto">
+        <!-- Progress Bar Line -->
+        <div class="absolute left-8 md:left-1/2 top-0 bottom-0 w-1 bg-gray-200 -translate-x-1/2 hidden md:block">
+          <div id="timeline-progress-line" class="w-full bg-gradient-to-b from-secondary to-primary transition-all duration-300 origin-top" style="height: 0%;"></div>
+        </div>
+
+        <!-- Timeline Steps -->
+        <div class="space-y-16">
+          <!-- Step 1: Consultation -->
+          <div class="flex flex-col md:flex-row items-start md:items-center relative timeline-step scroll-reveal fade-up">
+            <!-- Left Side / Content on Desktop -->
+            <div class="w-full pl-16 md:pl-0 md:w-1/2 md:pr-12 md:text-right order-2 md:order-1 mt-4 md:mt-0">
+              <span class="text-accent font-bold text-sm tracking-wider uppercase mb-1 block">Step 01</span>
+              <h3 class="font-display font-extrabold text-2xl text-gray-900 mb-2">Initial Consultation</h3>
+              <p class="text-gray-500 font-light text-sm max-w-md md:ml-auto leading-relaxed">
+                Profile evaluation with our experts to align on travel prerequisites, options, and pathways matching your background.
+              </p>
+            </div>
+            <!-- Node Marker -->
+            <div class="absolute left-8 md:left-1/2 w-8 h-8 rounded-full border-4 border-white bg-gray-300 z-10 -translate-x-1/2 flex items-center justify-center transition-all duration-500 timeline-node order-1 md:order-2">
+              <div class="w-2.5 h-2.5 rounded-full bg-white"></div>
+            </div>
+            <!-- Right Empty Space on Desktop -->
+            <div class="hidden md:block w-1/2 order-3"></div>
+          </div>
+
+          <!-- Step 2: Documentation -->
+          <div class="flex flex-col md:flex-row items-start md:items-center relative timeline-step scroll-reveal fade-up">
+            <!-- Left Empty Space on Desktop -->
+            <div class="hidden md:block w-1/2"></div>
+            <!-- Node Marker -->
+            <div class="absolute left-8 md:left-1/2 w-8 h-8 rounded-full border-4 border-white bg-gray-300 z-10 -translate-x-1/2 flex items-center justify-center transition-all duration-500 timeline-node">
+              <div class="w-2.5 h-2.5 rounded-full bg-white"></div>
+            </div>
+            <!-- Right Side / Content on Desktop -->
+            <div class="w-full pl-16 md:w-1/2 md:pl-12 mt-4 md:mt-0">
+              <span class="text-accent font-bold text-sm tracking-wider uppercase mb-1 block">Step 02</span>
+              <h3 class="font-display font-extrabold text-2xl text-gray-900 mb-2">Secure Documentation</h3>
+              <p class="text-gray-500 font-light text-sm max-w-md leading-relaxed">
+                Comprehensive checklist completion: compiling financial declarations, sponsorships, statements, and flight reserves.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 3: Application -->
+          <div class="flex flex-col md:flex-row items-start md:items-center relative timeline-step scroll-reveal fade-up">
+            <!-- Left Side / Content on Desktop -->
+            <div class="w-full pl-16 md:pl-0 md:w-1/2 md:pr-12 md:text-right order-2 md:order-1 mt-4 md:mt-0">
+              <span class="text-accent font-bold text-sm tracking-wider uppercase mb-1 block">Step 03</span>
+              <h3 class="font-display font-extrabold text-2xl text-gray-900 mb-2">Application Submission</h3>
+              <p class="text-gray-500 font-light text-sm max-w-md md:ml-auto leading-relaxed">
+                Lodging applications to corresponding embassies, scheduling VFS biometric slots, and executing payment transactions.
+              </p>
+            </div>
+            <!-- Node Marker -->
+            <div class="absolute left-8 md:left-1/2 w-8 h-8 rounded-full border-4 border-white bg-gray-300 z-10 -translate-x-1/2 flex items-center justify-center transition-all duration-500 timeline-node order-1 md:order-2">
+              <div class="w-2.5 h-2.5 rounded-full bg-white"></div>
+            </div>
+            <!-- Right Empty Space on Desktop -->
+            <div class="hidden md:block w-1/2 order-3"></div>
+          </div>
+
+          <!-- Step 4: Approval -->
+          <div class="flex flex-col md:flex-row items-start md:items-center relative timeline-step scroll-reveal fade-up">
+            <!-- Left Empty Space on Desktop -->
+            <div class="hidden md:block w-1/2"></div>
+            <!-- Node Marker -->
+            <div class="absolute left-8 md:left-1/2 w-8 h-8 rounded-full border-4 border-white bg-gray-300 z-10 -translate-x-1/2 flex items-center justify-center transition-all duration-500 timeline-node">
+              <div class="w-2.5 h-2.5 rounded-full bg-white"></div>
+            </div>
+            <!-- Right Side / Content on Desktop -->
+            <div class="w-full pl-16 md:w-1/2 md:pl-12 mt-4 md:mt-0">
+              <span class="text-accent font-bold text-sm tracking-wider uppercase mb-1 block">Step 04</span>
+              <h3 class="font-display font-extrabold text-2xl text-gray-900 mb-2">Visa Approval</h3>
+              <p class="text-gray-500 font-light text-sm max-w-md leading-relaxed">
+                Consistent case monitoring and final visa stamping updates. We notify you the moment your approval comes through.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 5: Travel -->
+          <div class="flex flex-col md:flex-row items-start md:items-center relative timeline-step scroll-reveal fade-up">
+            <!-- Left Side / Content on Desktop -->
+            <div class="w-full pl-16 md:pl-0 md:w-1/2 md:pr-12 md:text-right order-2 md:order-1 mt-4 md:mt-0">
+              <span class="text-accent font-bold text-sm tracking-wider uppercase mb-1 block">Step 05</span>
+              <h3 class="font-display font-extrabold text-2xl text-gray-900 mb-2">Bon Voyage!</h3>
+              <p class="text-gray-500 font-light text-sm max-w-md md:ml-auto leading-relaxed">
+                Pre-departure briefing, packing tips, airport updates, hotel checks, and safe landing protocols inside your destination.
+              </p>
+            </div>
+            <!-- Node Marker -->
+            <div class="absolute left-8 md:left-1/2 w-8 h-8 rounded-full border-4 border-white bg-gray-300 z-10 -translate-x-1/2 flex items-center justify-center transition-all duration-500 timeline-node order-1 md:order-2">
+              <div class="w-2.5 h-2.5 rounded-full bg-white"></div>
+            </div>
+            <!-- Right Empty Space on Desktop -->
+            <div class="hidden md:block w-1/2 order-3"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 7 — STUDY ABROAD
+       ========================================== -->
+  <section id="study-abroad" class="py-24 bg-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 relative z-10">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16 scroll-reveal fade-up">
+        <span class="text-primary font-bold text-xs uppercase tracking-widest bg-primary/5 px-4 py-1.5 rounded-full inline-block mb-3">Global Education</span>
+        <h2 class="font-display font-extrabold text-3xl md:text-5xl text-gray-900 leading-tight mb-4">
+          Study Abroad With Confidence
+        </h2>
+        <p class="text-gray-500 font-light text-base md:text-lg">
+          Gain admissions into globally accredited elite universities with fully streamlined study visa pathways.
+        </p>
+      </div>
+
+      <!-- Campus Banner (New Addition) -->
+      <div class="rounded-3xl overflow-hidden shadow-lg border border-gray-100 mb-16 relative h-64 sm:h-96 scroll-reveal fade-up">
+        <img src="/images/study_abroad.png" alt="University campus students building" class="w-full h-full object-cover filter brightness-[0.7]">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col justify-end p-8 sm:p-12 text-white">
+          <h3 class="font-display font-bold text-2xl sm:text-3xl mb-2">Secure Admissions In World-Class Universities</h3>
+          <p class="text-gray-200 text-sm sm:text-base font-light max-w-xl">
+            We handle profile matching, statement of purpose refinement, reference writing, and visa routing for USA, Europe, and Australia.
+          </p>
+        </div>
+      </div>
+
+      <!-- Country Cards Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+        <!-- USA -->
+        <div class="group bg-gray-50 border border-gray-100 rounded-2xl p-6 transition-all duration-300 hover:bg-white hover:shadow-xl hover:-translate-y-1.5 scroll-reveal fade-up">
+          <div class="w-12 h-12 bg-primary/5 text-primary rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+            <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-gray-800 mb-2">United States</h3>
+          <p class="text-gray-400 text-xs font-light mb-6 leading-relaxed">
+            Direct routing to top Ivy League, public state colleges, and STEM designated courses.
+          </p>
+          <button data-dialog-target="consultation-modal" class="text-primary group-hover:text-secondary font-semibold text-xs flex items-center gap-1">
+            Apply Now <i data-lucide="arrow-right" class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1"></i>
+          </button>
+        </div>
+
+        <!-- Canada -->
+        <div class="group bg-gray-50 border border-gray-100 rounded-2xl p-6 transition-all duration-300 hover:bg-white hover:shadow-xl hover:-translate-y-1.5 scroll-reveal fade-up delay-75">
+          <div class="w-12 h-12 bg-primary/5 text-primary rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+            <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-gray-800 mb-2">Canada</h3>
+          <p class="text-gray-400 text-xs font-light mb-6 leading-relaxed">
+            Post-Graduation Work Permits (PGWP) routing and Express Entry immigration pathways support.
+          </p>
+          <button data-dialog-target="consultation-modal" class="text-primary group-hover:text-secondary font-semibold text-xs flex items-center gap-1">
+            Apply Now <i data-lucide="arrow-right" class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1"></i>
+          </button>
+        </div>
+
+        <!-- UK -->
+        <div class="group bg-gray-50 border border-gray-100 rounded-2xl p-6 transition-all duration-300 hover:bg-white hover:shadow-xl hover:-translate-y-1.5 scroll-reveal fade-up delay-150">
+          <div class="w-12 h-12 bg-primary/5 text-primary rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+            <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-gray-800 mb-2">United Kingdom</h3>
+          <p class="text-gray-400 text-xs font-light mb-6 leading-relaxed">
+            Russell Group college admissions, 1-year Masters, and 2-year post-study work visa.
+          </p>
+          <button data-dialog-target="consultation-modal" class="text-primary group-hover:text-secondary font-semibold text-xs flex items-center gap-1">
+            Apply Now <i data-lucide="arrow-right" class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1"></i>
+          </button>
+        </div>
+
+        <!-- Australia -->
+        <div class="group bg-gray-50 border border-gray-100 rounded-2xl p-6 transition-all duration-300 hover:bg-white hover:shadow-xl hover:-translate-y-1.5 scroll-reveal fade-up delay-225">
+          <div class="w-12 h-12 bg-primary/5 text-primary rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+            <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-gray-800 mb-2">Australia</h3>
+          <p class="text-gray-400 text-xs font-light mb-6 leading-relaxed">
+            Group of Eight admissions, regional work benefits, and streamlined visa streams.
+          </p>
+          <button data-dialog-target="consultation-modal" class="text-primary group-hover:text-secondary font-semibold text-xs flex items-center gap-1">
+            Apply Now <i data-lucide="arrow-right" class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1"></i>
+          </button>
+        </div>
+
+        <!-- Germany -->
+        <div class="group bg-gray-50 border border-gray-100 rounded-2xl p-6 transition-all duration-300 hover:bg-white hover:shadow-xl hover:-translate-y-1.5 scroll-reveal fade-up delay-300">
+          <div class="w-12 h-12 bg-primary/5 text-primary rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+            <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-gray-800 mb-2">Germany</h3>
+          <p class="text-gray-400 text-xs font-light mb-6 leading-relaxed">
+            Admissions in public universities with zero tuition fee structure and English-taught Master streams.
+          </p>
+          <button data-dialog-target="consultation-modal" class="text-primary group-hover:text-secondary font-semibold text-xs flex items-center gap-1">
+            Apply Now <i data-lucide="arrow-right" class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 8 — TESTIMONIALS
+       ========================================== -->
+  <section class="py-24 bg-gray-50 relative overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <!-- Subtle artistic gradients -->
+      <div class="absolute top-0 left-1/4 w-[500px] h-[500px] bg-secondary/5 rounded-full filter blur-3xl"></div>
+      <div class="absolute bottom-0 right-1/4 w-[500px] h-[500px] bg-primary/5 rounded-full filter blur-3xl"></div>
+    </div>
+
+    <div class="max-w-5xl mx-auto px-4 md:px-8 relative z-10">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16 scroll-reveal fade-up">
+        <span class="text-primary font-bold text-xs uppercase tracking-widest bg-primary/5 px-4 py-1.5 rounded-full inline-block mb-3">Client Reviews</span>
+        <h2 class="font-display font-extrabold text-3xl md:text-5xl text-gray-900 leading-tight mb-4">
+          Voices of Happy Travelers
+        </h2>
+      </div>
+
+      <!-- Testimonials Auto Slider / Carousel -->
+      <div class="relative overflow-hidden rounded-3xl bg-white/40 backdrop-blur-xl border border-white/50 shadow-xl p-8 sm:p-12 md:p-16 scroll-reveal scale">
+        <div id="testimonial-container" class="relative min-h-[220px]">
+          <!-- Slide 1 -->
+          <div class="testimonial-slide transition-opacity duration-500 flex flex-col gap-6">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 rounded-full bg-secondary/15 flex items-center justify-center font-bold text-secondary font-display text-lg">
+                  SR
+                </div>
+                <div>
+                  <h4 class="font-display font-bold text-gray-900 text-base">Shreya Roy</h4>
+                  <p class="text-xs text-gray-400">Singapore Tourist Visa & Holiday Package</p>
+                </div>
+              </div>
+              <div class="flex gap-1 text-accent">
+                <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+              </div>
+            </div>
+            <blockquote class="text-gray-600 font-light italic leading-relaxed text-sm sm:text-base">
+              "K28 Global Travels made our family trip to Singapore absolute magic. They handled the visas in less than a week and selected the best boutique hotel close to Marina Bay. Exceptional support throughout the travel."
+            </blockquote>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="testimonial-slide transition-opacity duration-500 flex flex-col gap-6 hidden">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 rounded-full bg-secondary/15 flex items-center justify-center font-bold text-secondary font-display text-lg">
+                  AM
+                </div>
+                <div>
+                  <h4 class="font-display font-bold text-gray-900 text-base">Arjun Mehta</h4>
+                  <p class="text-xs text-gray-400">USA F1 Student Visa</p>
+                </div>
+              </div>
+              <div class="flex gap-1 text-accent">
+                <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+              </div>
+            </div>
+            <blockquote class="text-gray-600 font-light italic leading-relaxed text-sm sm:text-base">
+              "The visa mock interviews prepared by the K28 counselors were the key to my approval at the US Embassy. They reviewed every financial document carefully. I highly recommend them to all students seeking education abroad!"
+            </blockquote>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="testimonial-slide transition-opacity duration-500 flex flex-col gap-6 hidden">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 rounded-full bg-secondary/15 flex items-center justify-center font-bold text-secondary font-display text-lg">
+                  VP
+                </div>
+                <div>
+                  <h4 class="font-display font-bold text-gray-900 text-base">Vikram Patel</h4>
+                  <p class="text-xs text-gray-400">Europe Schengen Business Visa</p>
+                </div>
+              </div>
+              <div class="flex gap-1 text-accent">
+                <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-accent"></i>
+              </div>
+            </div>
+            <blockquote class="text-gray-600 font-light italic leading-relaxed text-sm sm:text-base">
+              "Outstanding professional service. They managed our company's corporate business visas to Germany under extreme time pressure. Flawless execution and constant updates."
+            </blockquote>
+          </div>
+        </div>
+
+        <!-- Slider Pagination Indicator Dots -->
+        <div class="flex justify-center gap-3 mt-8">
+          <button class="test-dot w-3 h-3 rounded-full bg-primary transition-all duration-300" aria-label="Testimonial Slide 1 Indicator"></button>
+          <button class="test-dot w-3 h-3 rounded-full bg-gray-300 transition-all duration-300" aria-label="Testimonial Slide 2 Indicator"></button>
+          <button class="test-dot w-3 h-3 rounded-full bg-gray-300 transition-all duration-300" aria-label="Testimonial Slide 3 Indicator"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 9 — STATISTICS
+       ========================================== -->
+  <section class="py-16 bg-primary text-white relative overflow-hidden">
+    <!-- Overlay grid pattern -->
+    <div class="absolute inset-0 opacity-10 bg-[linear-gradient(to_right,#808080_1px,transparent_1px),linear-gradient(to_bottom,#808080_1px,transparent_1px)] bg-[size:24px_24px]"></div>
+    
+    <div class="max-w-7xl mx-auto px-4 md:px-8 relative z-10">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <!-- Metric 1 -->
+        <div class="scroll-reveal scale">
+          <div class="font-display font-extrabold text-3xl sm:text-5xl text-accent mb-2">
+            <span class="stat-counter" data-target="1000">0</span>+
+          </div>
+          <p class="text-xs sm:text-sm font-semibold tracking-wider text-gray-200 uppercase">Happy Travelers</p>
+        </div>
+
+        <!-- Metric 2 -->
+        <div class="scroll-reveal scale delay-75">
+          <div class="font-display font-extrabold text-3xl sm:text-5xl text-accent mb-2">
+            <span class="stat-counter" data-target="500">0</span>+
+          </div>
+          <p class="text-xs sm:text-sm font-semibold tracking-wider text-gray-200 uppercase">Visas Approved</p>
+        </div>
+
+        <!-- Metric 3 -->
+        <div class="scroll-reveal scale delay-150">
+          <div class="font-display font-extrabold text-3xl sm:text-5xl text-accent mb-2">
+            <span class="stat-counter" data-target="100">0</span>+
+          </div>
+          <p class="text-xs sm:text-sm font-semibold tracking-wider text-gray-200 uppercase">Study Abroad Students</p>
+        </div>
+
+        <!-- Metric 4 -->
+        <div class="scroll-reveal scale delay-225">
+          <div class="font-display font-extrabold text-3xl sm:text-5xl text-accent mb-2">
+            <span class="stat-counter" data-target="50">0</span>+
+          </div>
+          <p class="text-xs sm:text-sm font-semibold tracking-wider text-gray-200 uppercase">Destinations</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 10 — CALL TO ACTION
+       ========================================== -->
+  <section class="py-24 bg-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 relative z-10">
+      <!-- Gradient banner card -->
+      <div class="relative rounded-3xl overflow-hidden bg-gradient-to-r from-primary to-secondary p-8 sm:p-12 md:p-16 text-white text-center shadow-xl scroll-reveal scale">
+        <!-- Floating shapes background -->
+        <div class="absolute inset-0 pointer-events-none opacity-20">
+          <div class="absolute -top-10 -left-10 w-40 h-40 bg-white rounded-full filter blur-xl"></div>
+          <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-white rounded-full filter blur-xl"></div>
+        </div>
+
+        <div class="relative z-10 max-w-2xl mx-auto">
+          <h2 class="font-display font-extrabold text-3xl sm:text-5xl mb-6">
+            Ready For Your Next Journey?
+          </h2>
+          <p class="text-gray-100 font-light text-base sm:text-lg mb-8 leading-relaxed">
+            Schedule a free visa feasibility test or travel consult session with our leading experts today. Let's make your dream destination a reality.
+          </p>
+          <div class="flex flex-col sm:flex-row justify-center gap-4">
+            <button data-dialog-target="consultation-modal" class="bg-accent hover:bg-accent/90 text-white font-bold px-8 py-4 rounded-full shadow-lg hover:shadow-accent/20 transition-all active:scale-95 flex items-center justify-center gap-2 ripple-btn">
+              <i data-lucide="calendar" class="w-5 h-5"></i>
+              Book Consultation
+            </button>
+            <a href="https://wa.me/919345982800" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-8 py-4 rounded-full shadow-lg hover:shadow-emerald-600/20 transition-all active:scale-95 flex items-center justify-center gap-2">
+              <i data-lucide="message-square" class="w-5 h-5"></i>
+              WhatsApp Support
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 11 — CONTACT & DETAILS
+       ========================================== -->
+  <section id="contact" class="py-24 bg-gray-50 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 relative z-10">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16 scroll-reveal fade-up">
+        <span class="text-primary font-bold text-xs uppercase tracking-widest bg-primary/5 px-4 py-1.5 rounded-full inline-block mb-3">Get In Touch</span>
+        <h2 class="font-display font-extrabold text-3xl md:text-5xl text-gray-900 leading-tight mb-4">
+          Contact Our Global Hub
+        </h2>
+        <p class="text-gray-500 font-light text-base">
+          Drop in at our offices or consult with our experts online. We look forward to guiding you.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <!-- Contact details card -->
+        <div class="lg:col-span-1 bg-white border border-gray-100 p-8 rounded-3xl shadow-sm flex flex-col justify-between scroll-reveal slide-left">
+          <div class="space-y-8">
+            <!-- Office address -->
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center flex-shrink-0">
+                <i data-lucide="map-pin" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h4 class="font-display font-semibold text-gray-900 mb-1">Corporate Office</h4>
+                <p class="text-gray-500 text-sm font-light leading-relaxed">
+                  K28 Global Travels,<br>
+                  28 Luxury Tower, Suite 4B,<br>
+                  Premium Business Park, India
+                </p>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center flex-shrink-0">
+                <i data-lucide="phone" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h4 class="font-display font-semibold text-gray-900 mb-1">Direct Helpline</h4>
+                <p class="text-gray-900 text-base font-bold">+91 93459 82800</p>
+                <p class="text-gray-400 text-xs font-light">Toll-free customer line</p>
+              </div>
+            </div>
+
+            <!-- Emails -->
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center flex-shrink-0">
+                <i data-lucide="mail" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h4 class="font-display font-semibold text-gray-900 mb-1">Email Inquiries</h4>
+                <p class="text-gray-500 text-sm font-light">support@k28travels.com</p>
+                <p class="text-gray-500 text-sm font-light font-medium">visa@k28travels.com</p>
+              </div>
+            </div>
+
+            <!-- Business Hours -->
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center flex-shrink-0">
+                <i data-lucide="clock" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h4 class="font-display font-semibold text-gray-900 mb-1">Working Hours</h4>
+                <p class="text-gray-500 text-sm font-light">Mon - Sat: 9:30 AM - 6:30 PM</p>
+                <p class="text-gray-400 text-xs font-light">Sundays: Pre-booked slots only</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-gray-100 flex gap-4">
+            <a href="tel:9345982800" class="flex-1 bg-primary hover:bg-secondary text-white font-bold text-xs py-3 rounded-full text-center shadow-md transition-all active:scale-95">
+              Call Now
+            </a>
+            <a href="https://wa.me/919345982800" target="_blank" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs py-3 rounded-full text-center shadow-md transition-all active:scale-95 flex items-center justify-center gap-1">
+              <i data-lucide="message-square" class="w-4 h-4"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Google Maps Placeholder Container (Styled to fit Luxury theme) -->
+        <div class="lg:col-span-2 rounded-3xl overflow-hidden border border-gray-200 shadow-md relative min-h-[350px] scroll-reveal slide-right">
+          <!-- Styled Map Mock -->
+          <div class="absolute inset-0 bg-gray-200 flex flex-col items-center justify-center p-6 text-center">
+            <div class="w-16 h-16 bg-white text-primary rounded-full flex items-center justify-center shadow-lg mb-4 animate-bounce">
+              <i data-lucide="map-pin" class="w-8 h-8"></i>
+            </div>
+            <h3 class="font-display font-bold text-lg text-gray-800 mb-2">Google Maps Business View</h3>
+            <p class="text-gray-500 text-sm max-w-sm font-light mb-6">
+              Suite 4B, 28 Luxury Business Tower, Corporate Hub, Landmark Central Sector, India.
+            </p>
+            <a href="https://maps.google.com" target="_blank" class="bg-white border border-gray-300 hover:border-primary text-gray-700 hover:text-primary font-semibold text-xs px-6 py-3 rounded-full shadow-sm transition-all duration-300">
+              Get Directions
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 12 — FOOTER
+       ========================================== -->
+  <footer class="bg-gray-900 text-gray-400 pt-16 pb-8 border-t border-gray-800">
+    <div class="max-w-7xl mx-auto px-4 md:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+        <!-- Column 1: Brand & Bio -->
+        <div class="space-y-6">
+          <span class="font-display font-extrabold text-2xl tracking-tight text-white flex items-center gap-3">
+            <img src="/images/logo.jpg" alt="K28 Global Travels Logo" class="w-10 h-10 rounded-full border border-secondary shadow-md">
+            <span>K28 Global Travels</span>
+          </span>
+          <p class="text-sm font-light leading-relaxed text-gray-500">
+            A premium award-winning travel consultancy bridging pathways to global holiday destinations, student admissions, and tourist visas.
+          </p>
+          <div class="flex gap-4">
+            <a href="#" class="w-10 h-10 rounded-full bg-gray-800 hover:bg-primary text-white flex items-center justify-center transition-colors duration-300" aria-label="Facebook Page Link"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+            <a href="#" class="w-10 h-10 rounded-full bg-gray-800 hover:bg-primary text-white flex items-center justify-center transition-colors duration-300" aria-label="Twitter Account Link"><i data-lucide="twitter" class="w-4 h-4"></i></a>
+            <a href="#" class="w-10 h-10 rounded-full bg-gray-800 hover:bg-primary text-white flex items-center justify-center transition-colors duration-300" aria-label="Instagram Profile Link"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+            <a href="#" class="w-10 h-10 rounded-full bg-gray-800 hover:bg-primary text-white flex items-center justify-center transition-colors duration-300" aria-label="LinkedIn Company Link"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div>
+          <h3 class="font-display font-bold text-white text-base mb-6">Quick Links</h3>
+          <ul class="space-y-4 text-sm font-light">
+            <li><a href="#" class="hover:text-primary transition-colors">Home</a></li>
+            <li><a href="#services" class="hover:text-primary transition-colors">Services</a></li>
+            <li><a href="#destinations" class="hover:text-primary transition-colors">Destinations</a></li>
+            <li><a href="#packages" class="hover:text-primary transition-colors">Packages</a></li>
+            <li><a href="#study-abroad" class="hover:text-primary transition-colors">Study Abroad</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Services Links -->
+        <div>
+          <h3 class="font-display font-bold text-white text-base mb-6">Our Services</h3>
+          <ul class="space-y-4 text-sm font-light">
+            <li><a href="#services" class="hover:text-primary transition-colors">Visa Consultancy</a></li>
+            <li><a href="#services" class="hover:text-primary transition-colors">Holiday Packages</a></li>
+            <li><a href="#services" class="hover:text-primary transition-colors">Flight Tickets</a></li>
+            <li><a href="#services" class="hover:text-primary transition-colors">Cruise Bookings</a></li>
+            <li><a href="#services" class="hover:text-primary transition-colors">Travel Insurance</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Newsletter -->
+        <div class="space-y-6">
+          <h3 class="font-display font-bold text-white text-base mb-6">Newsletter</h3>
+          <p class="text-sm font-light text-gray-500">
+            Subscribe to receive seasonal flight discounts, visa updates, and tour package announcements.
+          </p>
+          <form class="flex flex-col gap-3">
+            <input type="email" autocomplete="email" placeholder="Your Email Address" aria-label="Newsletter Email Address" class="w-full bg-gray-800 border border-gray-700 text-white rounded-full px-5 py-3 text-sm focus:outline-none focus:border-primary transition-colors">
+            <button type="submit" class="bg-primary hover:bg-secondary text-white font-bold text-xs py-3 rounded-full transition-colors ripple-btn">
+              Subscribe
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="border-t border-gray-800 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-light text-gray-500">
+        <p>© 2026 K28 Global Travels. All rights reserved.</p>
+        <div class="flex gap-6">
+          <a href="#" class="hover:text-primary transition-colors">Privacy Policy</a>
+          <a href="#" class="hover:text-primary transition-colors">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+
+  <!-- ==========================================
+       FLOATING WHATSAPP CTA
+       ========================================== -->
+  <a id="whatsapp-float" href="https://wa.me/919345982800" target="_blank" class="fixed bottom-24 right-6 sm:right-8 md:bottom-8 z-40 w-14 h-14 bg-emerald-600 hover:bg-emerald-500 text-white rounded-full shadow-2xl flex items-center justify-center transition-all duration-300 hover:scale-110 active:scale-95" aria-label="Chat with us on WhatsApp">
+    <svg class="w-7 h-7 fill-white" viewBox="0 0 24 24">
+      <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.73-1.45L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.97C16.59 1.968 14.117 1.48 12.008 1.48c-5.442 0-9.87 4.372-9.874 9.802-.001 1.73.473 3.41 1.37 4.916l-.997 3.634 3.738-.978zm11.58-6.075c-.32-.16-1.89-.93-2.185-1.04-.294-.11-.51-.16-.723.16-.214.32-.83 1.04-1.016 1.25-.187.21-.375.24-.696.08-.32-.16-1.353-.5-2.576-1.59-1.026-.915-1.63-2.046-1.83-2.39-.2-.345-.02-.53.15-.69.152-.14.32-.37.48-.56.16-.19.213-.32.32-.53.107-.21.05-.4-.025-.56-.075-.16-.723-1.74-.99-2.39-.26-.63-.526-.54-.723-.55-.186-.01-.4-.01-.613-.01-.213 0-.56.08-.853.4-.293.32-1.12 1.1-1.12 2.68s1.147 3.11 1.307 3.32c.16.21 2.257 3.45 5.467 4.837.763.33 1.357.527 1.82.674.767.24 1.467.207 2.02.12.617-.09 1.89-.77 2.156-1.48.266-.71.266-1.32.187-1.45-.078-.13-.294-.21-.615-.37z"/>
+    </svg>
+  </a>
+
+  <!-- ==========================================
+       STICKY MOBILE CTA
+       ========================================== -->
+  <div id="mobile-sticky-cta" class="fixed bottom-0 inset-x-0 z-40 bg-white/90 backdrop-blur-md border-t border-gray-100 p-4 flex gap-4 md:hidden shadow-lg transition-transform duration-300 translate-y-full">
+    <button data-dialog-target="consultation-modal" class="flex-1 bg-primary hover:bg-secondary text-white font-bold py-3.5 rounded-full text-center text-sm shadow-md ripple-btn">
+      Book Consultation
+    </button>
+    <a href="tel:9345982800" class="w-14 bg-gray-50 border border-gray-200 text-gray-700 rounded-full flex items-center justify-center">
+      <i data-lucide="phone" class="w-5 h-5"></i>
+    </a>
+  </div>
+
+  <!-- ==========================================
+       SECTION 13 — INTERACTIVE CONSULTATION DIALOG MODAL
+       ========================================== -->
+  <dialog id="consultation-modal" class="rounded-3xl shadow-2xl p-0 w-full max-w-lg overflow-hidden border border-gray-100 backdrop:bg-black/60 backdrop:backdrop-blur-sm">
+    <div class="p-8 relative bg-white">
+      <!-- Close Button -->
+      <button id="close-modal-btn" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600 focus:outline-none" aria-label="Close Consultation Modal">
+        <i data-lucide="x" class="w-6 h-6"></i>
+      </button>
+
+      <div class="text-center mb-6">
+        <div class="w-12 h-12 bg-secondary/15 text-secondary rounded-full flex items-center justify-center mx-auto mb-3">
+          <i data-lucide="calendar" class="w-6 h-6"></i>
+        </div>
+        <h3 class="font-display font-extrabold text-2xl text-gray-900">Book Free Consultation</h3>
+        <p class="text-gray-400 text-xs font-light mt-1">Get immediate advice on visas, tour packages, and studies.</p>
+      </div>
+
+      <form id="consultation-form" action="#" class="space-y-4">
+        <!-- Name -->
+        <div>
+          <label for="modal-name" class="block text-xs font-semibold uppercase tracking-wider text-gray-500 mb-1.5">Full Name</label>
+          <input type="text" id="modal-name" name="name" required placeholder="John Doe" autocomplete="name" class="w-full bg-gray-50 border border-gray-200 text-gray-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all">
+        </div>
+
+        <!-- Phone -->
+        <div>
+          <label for="modal-phone" class="block text-xs font-semibold uppercase tracking-wider text-gray-500 mb-1.5">Phone Number</label>
+          <input type="tel" id="modal-phone" name="phone" required placeholder="93459 82800" autocomplete="tel" inputmode="tel" class="w-full bg-gray-50 border border-gray-200 text-gray-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all">
+        </div>
+
+        <!-- Service Required Dropdown -->
+        <div>
+          <label for="modal-service" class="block text-xs font-semibold uppercase tracking-wider text-gray-500 mb-1.5">Service Required</label>
+          <select id="modal-service" name="service" required class="w-full bg-gray-50 border border-gray-200 text-gray-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all">
+            <option value="" disabled selected>Select service type</option>
+            <option value="visa">Visa Consultancy</option>
+            <option value="holiday">Holiday Packages</option>
+            <option value="flight">Flight Ticket Booking</option>
+            <option value="cruise">Cruise Booking</option>
+            <option value="study">Study Abroad Programs</option>
+            <option value="insurance">Travel Insurance</option>
+          </select>
+        </div>
+
+        <!-- Message -->
+        <div>
+          <label for="modal-message" class="block text-xs font-semibold uppercase tracking-wider text-gray-500 mb-1.5">Your Message (Optional)</label>
+          <textarea id="modal-message" name="message" rows="3" placeholder="Tell us about your travel dates or requirements" class="w-full bg-gray-50 border border-gray-200 text-gray-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all"></textarea>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" class="w-full bg-primary hover:bg-secondary text-white font-bold py-4 rounded-xl transition-all shadow-lg active:scale-[0.98] flex items-center justify-center gap-2 ripple-btn mt-6">
+          Submit Appointment Request
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </form>
+
+      <!-- Successful message alert (hidden by default) -->
+      <div id="modal-success-msg" class="hidden absolute inset-0 bg-white flex flex-col items-center justify-center p-8 text-center transition-all duration-300">
+        <div class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mb-4">
+          <i data-lucide="check-circle-2" class="w-10 h-10"></i>
+        </div>
+        <h3 class="font-display font-extrabold text-2xl text-gray-900 mb-2">Request Submitted!</h3>
+        <p class="text-gray-500 text-sm font-light max-w-sm">
+          Thank you for choosing K28. Our senior consultant will call you at your preferred number within 2 hours.
+        </p>
+        <button id="success-close-btn" class="mt-8 bg-gray-900 hover:bg-gray-800 text-white font-bold px-8 py-3 rounded-full text-xs shadow-md transition-all active:scale-95">
+          Close Window
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Lucide Icons Library (via CDN) -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Application JS Code -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
